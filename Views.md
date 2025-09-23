@@ -15,6 +15,18 @@
 
 https://github.com/user-attachments/assets/7d3fe216-0f3b-44e6-ba61-b59aeb912fc2
 
+### View #5 - Home
+
+![Sin título](https://github.com/user-attachments/assets/24c6dc7b-5049-4e04-b50c-0e793488067e)
+
+### View $6 - Post detail
+
+![Sin título](https://github.com/user-attachments/assets/9fb73939-a579-4748-a911-3fef9fce4d2d)
+
+### View #7 - Search bar
+
+![Sin título](https://github.com/user-attachments/assets/2ee4a962-a04a-410c-a723-ae58a790ede6)
+
 
 ### View #8
 
