@@ -16,3 +16,21 @@
 https://github.com/user-attachments/assets/7d3fe216-0f3b-44e6-ba61-b59aeb912fc2
 
 
+### View #8
+
+<img width="395" height="880" alt="Screenshot 2025-09-22 234044" src="https://github.com/user-attachments/assets/a852d33a-0752-4aa2-b851-0fa4fe5e9613" />
+
+
+### View #9
+
+
+
+<img width="462" height="1046" alt="Screenshot 2025-09-22 233850" src="https://github.com/user-attachments/assets/e24cd523-b08e-4b60-9524-a1eab992419f" />
+
+
+### View #10
+
+
+
+
+<img width="466" height="966" alt="Screenshot 2025-09-22 233905" src="https://github.com/user-attachments/assets/7cad0214-2d74-4d9d-9b45-15ed379ae3ec" />
